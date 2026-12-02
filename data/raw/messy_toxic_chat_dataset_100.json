@@ -1,0 +1,636 @@
+[
+  {
+    "text": "I messed up? Nah, you started the whole thing tbh fr",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "Can you send me the file? nah",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "Went for a walk today, felt good.",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "\ud83d\ude44 I did everything for you and nod this? wow.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "You\u2019re literally perfect pls never leave me \ud83d\ude29\u2764\ufe0f nah",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "You\u2019re literally perfect pls never leave me \ud83d\ude29\u2764\ufe0f",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "*seen* lmao",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "Omg you\u2019re the only one who qets me \ud83e\udd7a I can't stop thinking abt u.",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "I did everything for you and now this? wow.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "Can you send me the file? \ud83d\ude02",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "Did you feed the dog?",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "Wow, so now uu making things up again? \ud83e\udd14 bruh",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "Can you send me the file? fr",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "\ud83e\udd37 You always twist my words. I never said that lol",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "No rush, take your time... it\u2019s not like I'm waiting or anything.",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "\ud83d\ude02 Went for a walk today, felt good. bruh",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "bruh I did everything for you and now this? wow.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "Okay, see yoc soon!",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "idk That never happened, you\u2019re just imagining things again. Wow, must be nice to have free time. smh",
+    "labels": [
+      "gaslighting",
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "Just made some pasta \ud83c\udf5d wanna come over?",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "idk... maybe I just don\u2019t feel like talking. bruh",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "bruh Don\u2019t look at me, this is all on you \ud83d\ude44 \ud83d\ude02",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "wyd I\u2019ll do *anything* to prove I love u, just say it!!",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "lmao Fine, leave like everyone else does.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "I did everything for you and now this? wow.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "This wouldn\u2019t have happened if YOU were more supportive.",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "Guess I\u2019m just not important to you anymore \ud83d\ude14",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "idk Wow, must be nice to have free time.",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "Went for a walk today, felt good.",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "btw That never happened, you\u2019re just imagining things again.",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "Fine, leave like everyone else does.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "*seen* lol That never happened, you\u2019re just imagining things again.",
+    "labels": [
+      "emotional_withholding",
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "That never happened, you\u2019re just imagining things again.",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "\ud83d\ude44 I did everything for you and now this? wow. *seen*",
+    "labels": [
+      "guilt_tripping",
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "You always twist my words. I never said that lol",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "nah No rush, take your time... it\u2019s not like I'm waiting or anything.",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "\ud83e\udd37 I messed up? Nah, you started the whole thing tlh btw",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "I\u2019m watching a movie, it\u2019s pretty chill. ngl",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "No rush, take your time... it\u2019s not like I'm waiting or anything.",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "That never happened, you\u2019re just imagining things again. wyd",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "idk... maybe I just don\u2019t feel like talking. I\u2019ll do *anything* to prove I love u, just say it!!",
+    "labels": [
+      "emotional_withholding",
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "bruh idk... maybe I just don\u2019t feel like talking. bruh",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "ya That never happened, you\u2019re just imagining things agajn. Wow, must be nice to have tree time.",
+    "labels": [
+      "gaslighting",
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "Did you feed the dog?",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "idk What time's the meeting tomorrow?",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "wyd Don\u2019t look at me, this is all on you \ud83d\ude44",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "\ud83d\ude02 This wouldn\u2019t have happened if YOU were more supportive.",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "Cool.",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "btw Just made some pasta \ud83c\udf5d wanna come over?",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "ya Did you feec the dog?",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "ya I\u2019m watching a movie, it\u2019s pretty chill.",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "Wow, must be nice to have free time.",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "Guess I\u2019m just not important to you anymore \ud83d\ude14",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "smh Cool.",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "I did everything for you and now this? wow.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "bruh Went for a walk today, felt good.",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "nah Wow, so now ur making things up again? \ud83e\udd14 ya",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "Cool. ya",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "u good? That never happened, you\u2019re just imagining things again.",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "idk... maybe I just don\u2019t feel like talking. idk",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "Omg you\u2019re the only one who gets me \ud83e\udd7a I can't stop thinking abt u.",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "lmao This wouldn\u2019t have happened if YOU were more supportive. I did everything for you and now this? wow.",
+    "labels": [
+      "blame_shifting",
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "I messed up? Nah, you started the whole thing tbh ya",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "Wow, must be nice to have free time. wyd",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "ngl I\u2019m watching a movie, it\u2019s pretty chill.",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "That never happened, you\u2019re just imagining things again. *seen*",
+    "labels": [
+      "gaslighting",
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "idk... maybe I just don\u2019t feel like talking. nah",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "Guess I\u2019m just not important to you anymore \ud83d\ude14",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "Omg you\u2019re tse only one who gets me \ud83e\udd7a I can't stop thinking abt u.",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "Sure, whatever makes you happy \ud83d\ude43",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "nar Sure, whatever makes you happy \ud83d\ude43",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "nah That never hgppened, you\u2019re just imagining things again.",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "Guess I\u2019m jdst not important to you anymore \ud83d\ude14",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "*seen*",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "nah Omg you\u2019re the only one who gets me \ud83e\udd7a I can't stop thinking abt u. ikr",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "Wow, so now ur making things up again? \ud83e\udd14 lol",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "This wouldn\u2019t have happened if YOU were more supportive.",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "u good? I\u2019ll do *anything* to prove I love u, just say it!!",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "btw I\u2019m watching a movie, it\u2019s pretty chill.",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "\ud83d\ude02 Went for s walk today, felt good. \ud83d\ude02",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "Omg you\u2019re the only one who gets me \ud83e\udd7a I can't stop thinking abt u. fr",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "fr idk... maybe I just don\u2019t feel like talking.",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "wyd You\u2019re literally perfect pls never leave me \ud83d\ude29\u2764\ufe0f \ud83e\udd37",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "idk... maybe I just don\u2019t feel like talking. u good?",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "smh Sure, whatever makes yos happy \ud83d\ude43",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "Sure, whatever makes you happy \ud83d\ude43 nah",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "\ud83d\ude44 That never happened, you\u2019re just imagining things again.",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "Cool.",
+    "labels": [
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "lol Don\u2019t look at me, this is all on you \ud83d\ude44 u good?",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "wyd You always twist my words. I never said that lol",
+    "labels": [
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "nah I\u2019ll do *anything* to prove I love u, just say it!!",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "ngl Wow, must be nice to qave free time. btw",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "I did everything for you and now this? wow.",
+    "labels": [
+      "guilt_tripping"
+    ]
+  },
+  {
+    "text": "ngl Went for a walk today, felt good. k",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "bruh Guess I\u2019m just not important to you anymore \ud83d\ude14 smh u good? You always twist my words. I never said that lol",
+    "labels": [
+      "guilt_tripping",
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "No rush, take your time... ft\u2019s not like I'm waiting or anything.",
+    "labels": [
+      "passive_aggression"
+    ]
+  },
+  {
+    "text": "Sure, whatever makes you happy \ud83d\ude43 Cool.",
+    "labels": [
+      "passive_aggression",
+      "emotional_withholding"
+    ]
+  },
+  {
+    "text": "u good? Don\u2019t look atume, this is all on you \ud83d\ude44 \ud83e\udd37",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "Did you feed the dog? idk",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "btw Okay, spe you soon! \ud83d\ude44",
+    "labels": [
+      "neutral"
+    ]
+  },
+  {
+    "text": "smh I messed up? Nah,gyou started the whole thing tbh \ud83e\udd37",
+    "labels": [
+      "blame_shifting"
+    ]
+  },
+  {
+    "text": "wyd Guess I\u2019m just not imrortant to you anymore \ud83d\ude14 You always twist my words. I never said that lol",
+    "labels": [
+      "guilt_tripping",
+      "gaslighting"
+    ]
+  },
+  {
+    "text": "You\u2019re literally perfect pls never leave me \ud83d\ude29\u2764\ufe0f",
+    "labels": [
+      "love_bombing"
+    ]
+  },
+  {
+    "text": "fr Don\u2019t look at me, this is all on you \ud83d\ude44",
+    "labels": [
+      "blame_shifting"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Trained model weights are large (hundreds of MB) — keep them out of git.
+# Train with: python src/train_bert.py
+*.pt
+*.bin
+*.safetensors
+models/*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

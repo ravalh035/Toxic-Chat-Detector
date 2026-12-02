@@ -1,0 +1,16 @@
+{
+  "model": "tfidf+logreg",
+  "test_size": 2657,
+  "macro_f1": 0.947,
+  "micro_f1": 0.983,
+  "per_label": {
+    "blame_shifting": 0.984,
+    "control_behavior": 0.99,
+    "emotional_withholding": 0.692,
+    "gaslighting": 0.995,
+    "guilt_tripping": 0.995,
+    "love_bombing": 0.994,
+    "passive_aggression": 0.933,
+    "neutral": 0.994
+  }
+}
