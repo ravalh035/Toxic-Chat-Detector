@@ -95,6 +95,18 @@ python src/train_bert.py --epochs 3 --batch 32
 python src/predict.py --text "I never said that, you always twist my words"
 ```
 
+### One-click GPU setup (Windows + NVIDIA)
+
+On a machine with an NVIDIA GPU, `setup_gpu.ps1` creates a venv, installs the
+CUDA build of PyTorch, verifies the GPU, builds the dataset, and (optionally)
+trains BERT — in one command:
+
+```powershell
+.\setup_gpu.ps1 -Train            # setup + train on the GPU (batch 16)
+# .\setup_gpu.ps1                  # setup only
+# .\setup_gpu.ps1 -Train -Batch 8  # smaller batch if VRAM is tight
+```
+
 ---
 
 ## Project layout
